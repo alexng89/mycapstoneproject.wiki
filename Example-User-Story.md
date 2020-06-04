@@ -1,9 +1,12 @@
 # User Story 1
 
 ## Hardware and Sensor(s)
-**User Story Title**: Sensor(s) used to capture data about the bird's look and sound
-**Priority**: [TBD1]
-**Level of Effort (LOE) Estimate**: [TBD1loe]
+**User Story Title**: Sensor(s) used to capture data about the bird's look and sound  
+
+**Priority**: [TBD1]  
+
+**Level of Effort (LOE) Estimate**: [TBD1loe]  
+
 
 **As a hardware engineer**,
 **I want to** purchase and setup a cost-effective set of sensors and compute hardware to at least take video or interval-ed images of the bird feeder's land pad for the birds, 
