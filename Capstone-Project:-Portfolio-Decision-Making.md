@@ -22,7 +22,6 @@
 **I want to** build an app to scrape data from a pricing source (e.g. Yahoo finance), 
 **so that I** can compute attributes of my portfolio using using the pricing data
 
-**AC**
 **Given** a list of tickers,
 **When** list and existing position is confirmed,
 **Then** app scrapes the historical price data from pricing source (e.g. Yahoo finance)
@@ -37,7 +36,6 @@
 **I want to** have the data stored, 
 **so that I** can have data from which to calculate my current portfolio attributes
 
-**AC**
 **Given** a simple storage solution (e.g. cloud storage/csv file etc.),
 **When** user accesses the storage solution,
 **Then** raw data is available
@@ -52,7 +50,6 @@
 **I want to** calculate the existing attributes of my portfolio, 
 **so that I** can see what my portfolio risk profile is
 
-**AC**
 **Given** a simple browser,
 **When** data analysis is complete,
 **Then** portfolio attributes (e.g. return and risk profile) is shown relative to a benchmark (e.g. S&P 500)
@@ -67,7 +64,6 @@
 **I want to** run simulations to see how much of a liquid ETF I need to purchase, 
 **so that I** can improve my portfolio risk/reward ratio
 
-**AC**
 **Given** a simple web browser,
 **When** simulation is complete,
 **Then** it determines how much of a liquid ETF I will need to purchase to get the optimal results
