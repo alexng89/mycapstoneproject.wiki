@@ -52,13 +52,27 @@
 
 **Given** a simple browser,
 **When** data analysis is complete,
-**Then** portfolio attributes (e.g. return and risk profile) is shown relative to a benchmark (e.g. S&P 500)
+**Then** portfolio attributes (e.g. return and risk profile) is available to the user
+
+
+# Portfolio Visualization
+**User Story Title**: Visualize portfolio attributes  
+**Priority**: [TBD5]  
+**Level of Effort (LOE) Estimate**: [TBD5loe]  
+
+**As a data scientist**, 
+**I want to** represent the portfolio attributes visualized via a financial dashboard, 
+**so that I** get a single snapshot of my entire portfolio (risk, returns, positions etc.)
+
+**Given** a simple browser,
+**When** data analysis is complete,
+**Then** portfolio attributes (e.g. return and risk profile) are shown shown in a dashboard
 
 
 # Portfolio Optimization
 **User Story Title**: Optimize portfolio using liquid ETFs  
-**Priority**: [TBD5]  
-**Level of Effort (LOE) Estimate**: [TBD5loe]  
+**Priority**: [TBD6]  
+**Level of Effort (LOE) Estimate**: [TBD6loe]  
 
 **As a financial advisor**, 
 **I want to** run simulations to see how much of a liquid ETF I need to purchase, 
