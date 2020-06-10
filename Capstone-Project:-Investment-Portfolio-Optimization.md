@@ -8,7 +8,7 @@
 **so that I** am not taking inefficient/excessive risks in my portfolio
 
 **AC**
-**Given** a file (csv/excel etc.) that contains my existing portfolio position (e.g. ticker name and number of shares etc.),
+**Given** a data input (csv/excel/json/any data format) that contains my existing portfolio position (e.g. ticker name and number of shares etc.),
 **When** I choose a liquid ETF that can be used to rebalance my portfolio,
 **Then** the app tells me how much of the chosen ETF I should purchase or sell to rebalance my portfolio
 
