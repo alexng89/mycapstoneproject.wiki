@@ -1,4 +1,4 @@
-# Data Procurement
+# Data Procurement [DATA_PROC-100]
 **User Story Title**: Data for computing portfolio attributes  
 **Priority**: [TBD1]  
 **Level of Effort (LOE) Estimate**: [TBD1loe]  
@@ -12,7 +12,7 @@
 **Then** app scrapes the historical price data from pricing source (e.g. Yahoo finance)
 
 
-# Data Storage
+# Data Storage [DATA_STORE-200]
 **User Story Title**: Data storage solutions  
 **Priority**: [TBD2]  
 **Level of Effort (LOE) Estimate**: [TBD2loe]  
@@ -26,7 +26,7 @@
 **Then** raw data is available
 
 
-# Portfolio Analysis
+# Portfolio Analysis [PORT_ANZ-300]
 **User Story Title**: Analyze portfolio attributes  
 **Priority**: [TBD3]  
 **Level of Effort (LOE) Estimate**: [TBD3loe]  
@@ -40,7 +40,7 @@
 **Then** portfolio attributes (e.g. return and risk profile) is available to the user
 
 
-# Portfolio Visualization
+# Portfolio Visualization [PORT_VIZ-400]
 **User Story Title**: Visualize portfolio attributes  
 **Priority**: [TBD4]  
 **Level of Effort (LOE) Estimate**: [TBD4loe]  
@@ -54,7 +54,7 @@
 **Then** portfolio attributes (e.g. return and risk profile) are shown shown in a dashboard
 
 
-# Portfolio Optimization
+# Portfolio Optimization [PORT_OPT-500]
 **User Story Title**: Optimize portfolio using liquid ETFs  
 **Priority**: [TBD5]  
 **Level of Effort (LOE) Estimate**: [TBD5loe]  
