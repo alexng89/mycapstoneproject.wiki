@@ -1,7 +1,7 @@
-# Data Procurement [DATA_PROC-100]
+# Data Procurement [DATA_PROC-200]
 **User Story Title**: Data for computing portfolio attributes  
-**Priority**: [TBD1]  
-**Level of Effort (LOE) Estimate**: [TBD1loe]  
+**Priority**: [TBD2]  
+**Level of Effort (LOE) Estimate**: [TBD2loe]  
 
 **As a data analyst**,
 **I want to** build an app to scrape data from a pricing source (e.g. Yahoo finance), 
@@ -12,10 +12,10 @@
 **Then** app scrapes the historical price data from pricing source (e.g. Yahoo finance)
 
 
-# Data Storage [DATA_STORE-200]
+# Data Storage [DATA_STORE-300]
 **User Story Title**: Data storage solutions  
-**Priority**: [TBD2]  
-**Level of Effort (LOE) Estimate**: [TBD2loe]  
+**Priority**: [TBD3]  
+**Level of Effort (LOE) Estimate**: [TBD3loe]  
 
 **As a data architect**, 
 **I want to** have the data stored, 
@@ -26,10 +26,10 @@
 **Then** raw data is available
 
 
-# Portfolio Analysis [PORT_ANZ-300]
+# Portfolio Analysis [PORT_ANZ-400]
 **User Story Title**: Analyze portfolio attributes  
-**Priority**: [TBD3]  
-**Level of Effort (LOE) Estimate**: [TBD3loe]  
+**Priority**: [TBD4]  
+**Level of Effort (LOE) Estimate**: [TBD4loe]  
 
 **As a portfolio analyst**, 
 **I want to** calculate the existing attributes of my portfolio, 
@@ -40,10 +40,10 @@
 **Then** portfolio attributes (e.g. return and risk profile) is available to the user
 
 
-# Portfolio Visualization [PORT_VIZ-400]
+# Portfolio Visualization [PORT_VIZ-500]
 **User Story Title**: Visualize portfolio attributes  
-**Priority**: [TBD4]  
-**Level of Effort (LOE) Estimate**: [TBD4loe]  
+**Priority**: [TBD5]  
+**Level of Effort (LOE) Estimate**: [TBD5loe]  
 
 **As a data scientist**, 
 **I want to** represent the portfolio attributes visualized via a financial dashboard, 
@@ -54,10 +54,10 @@
 **Then** portfolio attributes (e.g. return and risk profile) are shown shown in a dashboard
 
 
-# Portfolio Optimization [PORT_OPT-500]
+# Portfolio Optimization [PORT_OPT-600]
 **User Story Title**: Optimize portfolio using liquid ETFs  
-**Priority**: [TBD5]  
-**Level of Effort (LOE) Estimate**: [TBD5loe]  
+**Priority**: [TBD6]  
+**Level of Effort (LOE) Estimate**: [TBD6loe]  
 
 **As a financial advisor**, 
 **I want to** run simulations to see how much of a liquid ETF I need to purchase, 
