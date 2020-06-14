@@ -8,4 +8,4 @@ Create a web-scrapping app to get data from Yahoo finance using the dummy portfo
 
 # Web-Scrapper II  
 **[DATA_PROC-103]**  
-After scrapping historical price data of the dummy portfolio, scrape the equivalent historical price data of the liquid ETF proxy (TBD).    
+After scrapping historical price data of the dummy portfolio, scrape the equivalent historical price data of the SPY ETF and a liquid ETF proxy (TBD).    
