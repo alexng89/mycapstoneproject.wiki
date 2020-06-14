@@ -2,7 +2,7 @@
 **[PORT_VIZ-401]**  
 Create a web-app that would show the respective components to the user. Build wire-frame for the web-app to incorporate the details below.  
 
-# Financial Dashboard  
+# Portfolio Snapshot  
 **[PORT_VIZ-402]**  
 Create a table to show the snapshot:  
 1. Ticker
