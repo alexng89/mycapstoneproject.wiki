@@ -21,3 +21,13 @@ Create a table to show the portfolio snapshot:
 Show two line charts:
 1. 1Y cumulative total returns time series of portfolio vs benchmark index (SPY ETF)
 2. Historical rolling 3M realized volatility of the portfolio vs benchmark (last 1Y)
+
+# Efficient Frontier  
+**[PORT_VIZ-404]**  
+Show chart of efficient frontier derived from Monte Carlo simulation
+1. Indicate where current portfolio is on the frontier
+2. Indicate where optimal portfolio is on the frontier
+
+# Portfolio Conclusion  
+**[PORT_VIZ-405]**  
+Conclude how much of the liquid proxy ETF that the user would need to buy in order to get the current portfolio to the optimal portfolio
