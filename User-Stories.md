@@ -1,3 +1,16 @@
+# Understanding The User [USER-100]
+**User Story Title**: Getting user inputs  
+**Priority**: [TBD1]  
+**Level of Effort (LOE) Estimate**: [TBD1loe]  
+
+**As a retail investor**,
+**I want to** be able to enter my current portfolio positions (ticker and number of shares), 
+**so that I** can see a snapshot of my portfolio, as well as the changes I need to make using a liquid ETF proxy.  
+
+**Given** a simple browser,
+**When** tickers and number of shares are entered,
+**Then** app shows my portfolio snapshot and the changes I need to make.
+
 # Data Procurement [DATA_PROC-200]
 **User Story Title**: Data for computing portfolio attributes  
 **Priority**: [TBD2]  
@@ -5,7 +18,7 @@
 
 **As a data analyst**,
 **I want to** build an app to scrape data from a pricing source (e.g. Yahoo finance), 
-**so that I** can compute attributes of my portfolio using using the pricing data
+**so that I** can compute attributes of the portfolio using the pricing data
 
 **Given** a list of tickers,
 **When** list and existing position is confirmed,
