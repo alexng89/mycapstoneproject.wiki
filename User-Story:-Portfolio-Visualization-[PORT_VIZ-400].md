@@ -1,8 +1,23 @@
 # Financial Dashboard  
 **[PORT_VIZ-401]**  
-Create a table to show the portfolio snapshot:  
+Create a table to show the snapshot:  
 1. Ticker
 2. Company/fund name
 3. Number of shares
 4. Latest price of each share
 5. Latest $ value of position
+6. Periodic returns: 1D, 1M, 3M, 6M, 1Y
+
+# Portfolio Benchmarking  
+**[PORT_VIZ-402]**  
+Create a table to show the portfolio snapshot:  
+1. Changes in total returns of portfolio: 1D, 1M, 3M, 6M, 1Y
+2. Changes in total returns of the benchmark index (SPY ETF): 1D, 1M, 3M, 6M, 1Y
+3. Changes in volatility of portfolio: 1D, 1M, 3M, 6M, 1Y
+4. Changes in volatility of the benchmark index (SPY ETF): 1D, 1M, 3M, 6M, 1Y
+
+# Portfolio Visualiztion  
+**[PORT_VIZ-403]**  
+Show two line charts:
+1. A line chart of cumulative total returns time series of portfolio vs benchmark index (SPY ETF)
+2. A line chart of historical volatility of the portfolio vs benchmark
