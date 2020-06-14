@@ -16,7 +16,7 @@ Create a table to show the portfolio snapshot:
 3. Changes in volatility of portfolio: 1D, 1M, 3M, 6M, 1Y
 4. Changes in volatility of the benchmark index (SPY ETF): 1D, 1M, 3M, 6M, 1Y
 
-# Portfolio Visualiztion  
+# Portfolio Visualization  
 **[PORT_VIZ-403]**  
 Show two line charts:
 1. A line chart of cumulative total returns time series of portfolio vs benchmark index (SPY ETF)
