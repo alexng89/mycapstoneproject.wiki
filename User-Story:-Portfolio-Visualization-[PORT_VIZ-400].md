@@ -30,4 +30,4 @@ Show chart of efficient frontier derived from Monte Carlo simulation
 
 # Portfolio Conclusion  
 **[PORT_VIZ-405]**  
-Conclude how much of the liquid proxy ETF that the user would need to buy in order to get the current portfolio to the optimal portfolio
+Conclude how much of the liquid proxy ETF that the user would need to buy/sell in order to get the current portfolio to the optimal portfolio
