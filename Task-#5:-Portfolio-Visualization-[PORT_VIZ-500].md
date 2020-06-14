@@ -27,7 +27,7 @@ Show two line charts:
 2. Historical rolling 3M realized volatility of the portfolio vs benchmark (last 1Y)
 
 # Efficient Frontier  
-**[PORT_VIZ-405]**  
+**[PORT_VIZ-505]**  
 Show chart of efficient frontier derived from Monte Carlo simulation
 1. Indicate where current portfolio is on the frontier
 2. Indicate where optimal portfolio is on the frontier
