@@ -19,5 +19,5 @@ Create a table to show the portfolio snapshot:
 # Portfolio Visualization  
 **[PORT_VIZ-403]**  
 Show two line charts:
-1. A line chart of cumulative total returns time series of portfolio vs benchmark index (SPY ETF)
-2. A line chart of historical volatility of the portfolio vs benchmark
+1. 1Y cumulative total returns time series of portfolio vs benchmark index (SPY ETF)
+2. Historical rolling 3M realized volatility of the portfolio vs benchmark (last 1Y)
