@@ -25,7 +25,7 @@ Complete the calculation of [total returns and volatility time series](https://g
 Generate the [Efficient Frontier](https://github.com/alexng89/mycapstoneproject/wiki/Task-%235:-Portfolio-Visualization-%5BPORT_VIZ-500%5D#efficient-frontier) using the processed data
 
 ## Sprint 8
-Generate all remaining [visualizations](https://github.com/alexng89/mycapstoneproject/wiki/Task-%235:-Portfolio-Visualization-%5BPORT_VIZ-500%5D#financial-dashboard) needed for the web-app
+Generate all remaining [visualizations](https://github.com/alexng89/mycapstoneproject/wiki/Task-%235:-Portfolio-Visualization-%5BPORT_VIZ-500%5D#portfolio-snapshot) needed for the web-app
 
 ## Sprint 9
 User Interface: design [wire-frame](https://github.com/alexng89/mycapstoneproject/wiki/Task-%235:-Portfolio-Visualization-%5BPORT_VIZ-500%5D#financial-dashboard) of web-app to incorporate visualizations and other basic functionality available to user on the [front-end](https://github.com/alexng89/mycapstoneproject/wiki/Task-%231:-Understanding-the-User-%5BUSER-100%5D#create-user-interface)
