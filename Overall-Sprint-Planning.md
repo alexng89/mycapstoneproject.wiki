@@ -16,15 +16,18 @@ Break down existing tasks into sub-tasks, better organize tasks using short-code
 Build [web scrappers](https://github.com/alexng89/mycapstoneproject/wiki/Task-%232:-Data-Procurement-%5BDATA_PROC-200%5D#web-scrapper-i) and test using a dummy portfolio  
 
 ## Sprint 5
-Write raw data to [csv](https://github.com/alexng89/mycapstoneproject/wiki/Task-%233:-Data-Storage-%5BDATA_STORE-300%5D#store-price-data-of-user-stocks) for now; will revisit format output once we learn about storage technologies in class
+[Store raw data as csv](https://github.com/alexng89/mycapstoneproject/wiki/Task-%233:-Data-Storage-%5BDATA_STORE-300%5D#store-price-data-of-user-stocks) for now; will revisit format output once we learn about storage technologies in class
 
 ## Sprint 6
 Complete the calculation of [total returns and volatility time series](https://github.com/alexng89/mycapstoneproject/wiki/Task-%234:-Portfolio-Analysis-%5BPORT_ANZ-400%5D#daily-total-returns)
 
 ## Sprint 7
+Generate the [Efficient Frontier](https://github.com/alexng89/mycapstoneproject/wiki/Task-%235:-Portfolio-Visualization-%5BPORT_VIZ-500%5D#efficient-frontier) using the processed data
 
 ## Sprint 8
+Generate all remaining [visualizations](https://github.com/alexng89/mycapstoneproject/wiki/Task-%235:-Portfolio-Visualization-%5BPORT_VIZ-500%5D#financial-dashboard) needed for the web-app
 
 ## Sprint 9
+User Interface: design [wire-frame](https://github.com/alexng89/mycapstoneproject/wiki/Task-%235:-Portfolio-Visualization-%5BPORT_VIZ-500%5D#financial-dashboard) of web-app to incorporate visualizations and other basic functionality available to user on the [front-end](https://github.com/alexng89/mycapstoneproject/wiki/Task-%231:-Understanding-the-User-%5BUSER-100%5D#create-user-interface)
 
 ## Sprint 10
