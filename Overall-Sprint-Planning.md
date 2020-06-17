@@ -13,8 +13,8 @@ Document user stories and task planning
 Break down existing tasks into sub-tasks, better organize tasks using short-codes and task numbers etc.
 
 ## Sprint 4
-Build web scrapper test using a dummy portfolio  
-[web scrappers](https://github.com/alexng89/mycapstoneproject/wiki/Task-%232:-Data-Procurement-%5BDATA_PROC-200%5D#web-scrapper-i)
+Build [web scrappers](https://github.com/alexng89/mycapstoneproject/wiki/Task-%232:-Data-Procurement-%5BDATA_PROC-200%5D#web-scrapper-i) and test using a dummy portfolio  
+
 
 ## Sprint 5
 Write raw data to csv for now; will revisit format output once we learn about storage technologies in class
