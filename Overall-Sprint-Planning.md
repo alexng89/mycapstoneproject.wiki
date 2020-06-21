@@ -8,6 +8,7 @@ Therefore, we will have 10 sprints within which to work.
 
 ## Sprint 2
 Document user stories and task planning  
+
 ![Project Image](https://user-images.githubusercontent.com/36176743/85214491-78d5b280-b339-11ea-9400-229522c3fae2.png)
 
 ## Sprint 3  
