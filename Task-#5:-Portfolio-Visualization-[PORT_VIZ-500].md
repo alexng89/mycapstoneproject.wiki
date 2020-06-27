@@ -12,6 +12,8 @@ Create a table to show the snapshot:
 5. Latest $ value of position
 6. Periodic returns: 1D, 1M, 3M, 6M, 1Y
 
+**[Update 27Jun20]** Completed this task, removed Company/Fund name requirement
+
 # Portfolio Benchmarking  
 **[PORT_VIZ-503]**  
 Create a table to show the portfolio snapshot:  
