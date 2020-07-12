@@ -26,7 +26,10 @@ Create a table to show the portfolio snapshot:
 **[PORT_VIZ-504]**  
 Show two line charts:
 1. 1Y cumulative total returns time series of portfolio vs benchmark index (SPY ETF)
-2. Historical rolling 3M realized volatility of the portfolio vs benchmark (last 1Y)
+2. Historical rolling 3M realized volatility of the portfolio vs benchmark (last 1Y)  
+
+**[Update 12Jul20]** Changed the 1Y cumulative total returns time series to begin from start date chosen by user  
+**[Update 12Jul20]** Data is available now, create the charts in dashboard
 
 # Efficient Frontier  
 **[PORT_VIZ-505]**  
