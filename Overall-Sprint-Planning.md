@@ -14,7 +14,7 @@ Document user stories and task planning
 ![Project Image](https://user-images.githubusercontent.com/36176743/85214491-78d5b280-b339-11ea-9400-229522c3fae2.png)  
 
 
-**Solution Architect**  
+**SOLUTION ARCHITECT**  
 
 ![Solution Architect](https://user-images.githubusercontent.com/36176743/87608683-8ed35a80-c6ce-11ea-80e5-a5f229975c3e.png)
 
