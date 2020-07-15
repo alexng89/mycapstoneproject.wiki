@@ -16,7 +16,7 @@ Document user stories and task planning
 
 **SOLUTION ARCHITECT**  
 
-![Solution Architect](https://user-images.githubusercontent.com/36176743/87608683-8ed35a80-c6ce-11ea-80e5-a5f229975c3e.png)
+![Solution Architect](https://user-images.githubusercontent.com/36176743/87609473-a90e3800-c6d0-11ea-89dd-f1bb47796024.png)
 
 ## Sprint 3  
 Break down existing tasks into sub-tasks, better organize tasks using short-codes and task numbers etc.
