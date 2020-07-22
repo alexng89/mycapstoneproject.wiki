@@ -22,7 +22,8 @@ Create a table to show the portfolio snapshot:
 3. Changes in volatility of portfolio: 1D, 1M, 3M, 6M, 1Y
 4. Changes in volatility of the benchmark index (SPY ETF): 1D, 1M, 3M, 6M, 1Y  
 
-**[Update 22Jul20]** Completed this task, but dropped changes in volatility requirements in snapshot (data is calculated for later use)  
+**[Update 22Jul20]** Completed this task, but dropped changes in volatility requirements in snapshot  
+**[Update 22Jul20]** Daily volatility of returns is calculated for later use  
 
 # Portfolio Visualization  
 **[PORT_VIZ-504]**  
@@ -31,7 +32,7 @@ Show two line charts:
 2. Historical rolling 3M realized volatility of the portfolio vs benchmark (last 1Y)  
 
 **[Update 12Jul20]** Changed the 1Y cumulative total returns time series to begin from start date chosen by user  
-**[Update 12Jul20]** Data is available now, create the charts in dashboard
+**[Update 12Jul20]** Data is available now, create the charts in dashboard    
 
 # Efficient Frontier  
 **[PORT_VIZ-505]**  
