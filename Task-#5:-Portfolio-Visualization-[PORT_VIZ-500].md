@@ -20,7 +20,9 @@ Create a table to show the portfolio snapshot:
 1. Changes in total returns of portfolio: 1D, 1M, 3M, 6M, 1Y
 2. Changes in total returns of the benchmark index (SPY ETF): 1D, 1M, 3M, 6M, 1Y
 3. Changes in volatility of portfolio: 1D, 1M, 3M, 6M, 1Y
-4. Changes in volatility of the benchmark index (SPY ETF): 1D, 1M, 3M, 6M, 1Y
+4. Changes in volatility of the benchmark index (SPY ETF): 1D, 1M, 3M, 6M, 1Y  
+
+**[Update 22Jul20]** Completed this task, but dropped changes in volatility requirements in snapshot (data is calculated for later use)  
 
 # Portfolio Visualization  
 **[PORT_VIZ-504]**  
