@@ -35,6 +35,7 @@ Show two line charts:
 
 **[Update 12Jul20]** Changed the 1Y cumulative total returns time series to begin from start date chosen by user  
 **[Update 12Jul20]** Data is available now, create the charts in dashboard    
+**[Update 22Jul20]** Dropped volatility requirement   
 
 # Efficient Frontier  
 **[PORT_VIZ-505]**  
