@@ -2,7 +2,7 @@
 **[PORT_VIZ-501]**  
 Create a web-app that would show the respective components to the user. Build wire-frame for the web-app to incorporate the details below  
 
-**[Update 14Jul20]** Completed wire-frame; to work on web-app
+**[Update 14Jul20]** Completed indicative [wire-frame](https://github.com/alexng89/mycapstoneproject/wiki/Overall-Sprint-Planning#sprint-9); to work on web-app
 
 # Portfolio Snapshot  
 **[PORT_VIZ-502]**  
