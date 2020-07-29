@@ -6,7 +6,7 @@ After scrapping historical price series for each ticker, store the historical da
 
 # Store Price Data Of Benchmark and ETF Proxy  
 **[DATA_STORE-302]**  
-After scrapping the corresponding historical price series of the benchmark and liquid ETF proxy, save the data to the file from [DATA_STORE-301].  
+After scrapping the corresponding historical price series of the benchmark (SPY for now), save the data to the file from [DATA_STORE-301].  
   
 **[Update 21Jun20]** Stored as csv file for now, to change to new storage solution when we learn new technologies
  
