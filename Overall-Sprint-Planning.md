@@ -11,7 +11,7 @@ Document user stories and task planning
 
 **PROJECT FLOW**
 
-![Project Image](https://user-images.githubusercontent.com/36176743/85214491-78d5b280-b339-11ea-9400-229522c3fae2.png)  
+![Project Image](https://user-images.githubusercontent.com/36176743/89586512-d6509080-d80d-11ea-8652-bdcb8c4c49c0.png)  
 
 
 **SOLUTION ARCHITECT**  
