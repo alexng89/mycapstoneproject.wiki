@@ -39,7 +39,6 @@ Generate all remaining [visualizations](https://github.com/alexng89/mycapstonepr
 ## Sprint 9
 User Interface: design [wire-frame](https://github.com/alexng89/mycapstoneproject/wiki/Task-%235:-Portfolio-Visualization-%5BPORT_VIZ-500%5D#financial-dashboard) of web-app to incorporate visualizations and other basic functionality available to user on the [front-end](https://github.com/alexng89/mycapstoneproject/wiki/Task-%231:-Understanding-the-User-%5BUSER-100%5D#create-user-interface)  
 
-![Landing Page](https://user-images.githubusercontent.com/36176743/87334435-a236c800-c50c-11ea-9a7d-a4e672ebc1de.png)
-![Portfolio Overview](https://user-images.githubusercontent.com/36176743/87334433-a19e3180-c50c-11ea-9852-c71f0b556d0b.png)
+![WireFrame](https://user-images.githubusercontent.com/36176743/89587339-72c76280-d80f-11ea-9777-c1e89887fd74.png)
 
 ## Sprint 10
