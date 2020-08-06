@@ -22,7 +22,7 @@ Document user stories and task planning
 Break down existing tasks into sub-tasks, better organize tasks using short-codes and task numbers etc.
 
 ## Sprint 4
-Build [web scrappers](https://github.com/alexng89/mycapstoneproject/wiki/Task-%232:-Data-Procurement-%5BDATA_PROC-200%5D#web-scrapper-i) and test using a dummy portfolio  
+Build [web scrapper](https://github.com/alexng89/mycapstoneproject/wiki/Task-%232:-Data-Procurement-%5BDATA_PROC-200%5D#web-scrapper-i) and test using a dummy portfolio  
 
 ## Sprint 5
 [Store raw data as csv](https://github.com/alexng89/mycapstoneproject/wiki/Task-%233:-Data-Storage-%5BDATA_STORE-300%5D#store-price-data-of-user-stocks) for now; will revisit format output once we learn about storage technologies in class
@@ -37,7 +37,7 @@ Generate the [Efficient Frontier](https://github.com/alexng89/mycapstoneproject/
 Generate all remaining [visualizations](https://github.com/alexng89/mycapstoneproject/wiki/Task-%235:-Portfolio-Visualization-%5BPORT_VIZ-500%5D#portfolio-snapshot) needed for the web-app
 
 ## Sprint 9
-User Interface: design [wire-frame](https://github.com/alexng89/mycapstoneproject/wiki/Task-%235:-Portfolio-Visualization-%5BPORT_VIZ-500%5D#financial-dashboard) of web-app to incorporate visualizations and other basic functionality available to user on the [front-end](https://github.com/alexng89/mycapstoneproject/wiki/Task-%231:-Understanding-the-User-%5BUSER-100%5D#create-user-interface)  
+User Interface: design wire frame of web-app to incorporate visualizations and other basic functionality available to user on the [front-end](https://github.com/alexng89/mycapstoneproject/wiki/Task-%231:-Understanding-the-User-%5BUSER-100%5D#create-user-interface)  
 
 ![WireFrame](https://user-images.githubusercontent.com/36176743/89587339-72c76280-d80f-11ea-9777-c1e89887fd74.png)
 
