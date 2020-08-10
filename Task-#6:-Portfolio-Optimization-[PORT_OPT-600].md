@@ -11,4 +11,4 @@ Create a table to show:
 2. Weights of each ticker in the minimum volatility portfolio
 3. Weights of each ticker in the optimal portfolio  
 
-**[Update 6Aug20]** Retrieved data from hidden div storage to create data table
+**[Update 6Aug20]** Retrieve data from hidden div storage to create data table
