@@ -6,7 +6,8 @@
 
 **[Update 27Jul20]** Created JSON file for all tickers   
 **[Update 29Jul20]** Create page links via Dash (clickable buttons etc.)   
-**[Update 1Aug20]** Adapt code to Dash framework   
+**[Update 4Aug20]** Adapting code to Dash framework   
+**[Update 5Aug20]** Styling datatables etc.   
 **[Update 6Aug20]** Completed 
 
 
