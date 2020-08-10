@@ -11,8 +11,8 @@ Create a table to show the snapshot:
 2. Latest price of each share
 3. Periodic returns: 1D, 1M, 3M, 6M, 1Y
 
-**[Update 27Jun20]** Completed this task, removed Company/Fund name requirement  
-**[Update 3Aug20]** Retrieved snapshot from hidden div storage to create data table
+**[Update 27Jun20]** Completed this task  
+**[Update 3Aug20]** Retrieve snapshot from hidden div storage to create data table
 
 # Efficient Frontier  
 **[PORT_VIZ-503]**  
@@ -21,6 +21,17 @@ Show chart of efficient frontier derived from Monte Carlo simulation
 2. Indicate where optimal portfolio is on the frontier  
 3. Indicate where minimum volatility portfolio is on the frontier
 
-**[Update 3Aug20]** Retrieved data from hidden div storage to create frontier
+**[Update 24Jun20]** Write functions for calculating sharpe ratios   
+**[Update 26Jun20]** Continue writing functions  
+**[Update 27Jun20]** Continue writing functions  
+**[Update 31Jun20]** Continue writing functions  
+**[Update 7Jul20]** Continue writing functions  
+**[Update 8Jul20]** Finish writing functions, with data output for storage into hidden div  
+**[Update 28Jul20]** Done away with csv storage solution; data stored in memory for processing (hidden div)  
+**[Update 3Aug20]** Retrieve data from hidden div storage to create frontier  
+**[Update 6Aug20]** Creating and styling frontier  
+**[Update 7Aug20]** Creating and styling frontier  
+**[Update 8Aug20]** Completed  
+
 
 
