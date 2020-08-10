@@ -2,7 +2,7 @@
 **[PORT_OPT-601]**  
 Run a Monte Carlo simulation with existing data to generate different portfolios that would create the efficient frontier.  
 
-**[Update 6Aug20]** Simulation ran; data stored in memory for charting (hidden div)  
+**[Update 3Aug20]** Ran simulation ran; data stored in memory for charting (hidden div)  
 
 # Simulation Outputs
 **[PORT_OPT-602]**  
