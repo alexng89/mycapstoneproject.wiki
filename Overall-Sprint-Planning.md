@@ -41,4 +41,5 @@ User Interface: design wire frame of web-app to incorporate visualizations and o
 
 ![WireFrame](https://user-images.githubusercontent.com/36176743/89587339-72c76280-d80f-11ea-9777-c1e89887fd74.png)
 
-## Sprint 10
+## Sprint 10  
+Finishing touches + kanban board grooming
