@@ -4,7 +4,7 @@
 **Level of Effort (LOE) Estimate**: [TBD1loe]  
 
 **As a retail investor**,
-**I want to** be able to enter my current portfolio positions (ticker and number of shares), 
+**I want to** be able to enter my current portfolio positions (tickers), 
 **so that I** can see a snapshot of my portfolio, as well as the changes I need to make to rebalance my portfolio.  
 
 **Given** a simple browser,
