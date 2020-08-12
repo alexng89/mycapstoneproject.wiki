@@ -5,10 +5,10 @@
 
 **As a retail investor**,
 **I want to** be able to enter my current portfolio positions (ticker and number of shares), 
-**so that I** can see a snapshot of my portfolio, as well as the changes I need to make using a liquid ETF proxy.  
+**so that I** can see a snapshot of my portfolio, as well as the changes I need to make to rebalance my portfolio.  
 
 **Given** a simple browser,
-**When** tickers and number of shares are entered,
+**When** tickers are entered,
 **Then** app shows my portfolio snapshot and the changes I need to make.
 
 # Data Procurement [DATA_PROC-200]
@@ -73,9 +73,9 @@
 **Level of Effort (LOE) Estimate**: [TBD6loe]  
 
 **As a financial advisor**, 
-**I want to** run simulations to see how much of a liquid ETF I need to purchase, 
+**I want to** run simulations to see how much of each position I need to purchase, 
 **so that I** can improve my portfolio risk/reward ratio
 
 **Given** a simple web browser,
 **When** simulation is complete,
-**Then** it determines how much of a liquid ETF I will need to purchase to get the optimal results
+**Then** it determines how much of each position I will need to purchase to get the optimal results
